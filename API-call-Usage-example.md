@@ -1,4 +1,4 @@
-### OpenAI API call Usage examples
+### OpenAI API call
 
 ```
 apikey = ENV['OPENAI_API_KEY']
